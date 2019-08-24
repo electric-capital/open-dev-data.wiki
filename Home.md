@@ -9,7 +9,7 @@ def get_info():
     """ get all information from github repos """
     datadir = "data/ecosystems"
     dd = os.path.abspath(os.path.join(os.path.dirname( __file__ ), '..', datadir))
-    print ("analysing ",dd)
+    print ("analyzing ", dd)
     orgs = list()
     repos = list()
     for dirpath, dnames, fnames in os.walk(dd):
@@ -25,7 +25,6 @@ def basic_example(repos, name):
     c = 0
     for r in repos:    
         if name in r["url"]:
-            #print (r)
             c+=1
 
     print ("repos with %s in its name %i"%(name,c))
